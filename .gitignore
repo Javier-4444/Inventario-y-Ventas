@@ -1,0 +1,54 @@
+# ==========================================
+# BACKEND (Python / Django / FastAPI)
+# ==========================================
+# Entornos virtuales
+env/
+venv/
+.venv/
+ENV/
+
+# Caché y compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Bases de datos locales y archivos multimedia subidos
+*.sqlite3
+*.db
+media/
+
+# ==========================================
+# FRONTEND (Node / React / Vite)
+# ==========================================
+# Dependencias instaladas
+node_modules/
+
+# Carpetas de compilación y caché
+dist/
+dist-ssr/
+build/
+.vite/
+*.local
+
+# Logs de gestores de paquetes
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ==========================================
+# VARIABLES DE ENTORNO Y CREDENCIALES
+# ==========================================
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# SISTEMA OPERATIVO Y EDITORES
+# ==========================================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
